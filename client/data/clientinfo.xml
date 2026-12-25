@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<clientinfo>
+  <connection>
+    <display>Friheim — Midgard Pure</display>
+    <address>127.0.0.1</address>
+    <port>6900</port>
+    <packetver>20220406</packetver>
+  </connection>
+</clientinfo>
