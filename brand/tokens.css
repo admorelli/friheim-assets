@@ -1,0 +1,42 @@
+/* Friheim design tokens — canonical source.
+   Governed by brand/visual-identity.md. Import, do not copy hex values.
+   Changing a token is changing the brand: update the document in the
+   same commit, with Allan's approval. */
+:root{
+  /* Navy — brand base */
+  --friheim-navy-950:#0B1220;
+  --friheim-navy-900:#101827;
+  --friheim-navy-800:#1B2A4A;
+  --friheim-navy-600:#17324F;
+  /* Teal — primary accent */
+  --friheim-teal-600:#0F766E;
+  --friheim-teal-500:#178C8C;
+  --friheim-teal-300:#5EC8C0;
+  /* Gold — scarce highlight, Play, diamond */
+  --friheim-gold-500:#D4A020;
+  --friheim-gold-400:#F59E0B;
+  --friheim-gold-200:#FDE68A;
+  /* Support */
+  --friheim-blue-500:#2E7FC2;
+  --friheim-panel:#F4F7FB;
+  --friheim-border:#8FA8C8;
+  --friheim-text:#EAF1FA;
+  --friheim-text-muted:#A9BCD4;
+  --friheim-text-dark:#1B2A4A;
+  /* Semantic states — never colour alone */
+  --friheim-success:#2FA36B;
+  --friheim-warning:#E0A100;
+  --friheim-error:#D64545;
+  /* Family accents */
+  --friheim-accent-pure:var(--friheim-gold-500);
+  --friheim-accent-swift:var(--friheim-teal-300);
+  --friheim-accent-storm:var(--friheim-blue-500);
+  /* Shape, type, motion */
+  --friheim-radius:12px;
+  --friheim-radius-btn:10px;
+  --friheim-font:"Inter",system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --friheim-font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace;
+  --friheim-gradient:linear-gradient(135deg,#101827,#17324F 55%,#0F766E);
+  --friheim-shadow:0 18px 48px rgba(0,0,0,.42);
+  --friheim-transition:160ms ease;
+}

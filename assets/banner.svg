@@ -6,15 +6,16 @@
       <stop offset="1" stop-color="#0f766e"/>
     </linearGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f59e0b"/>
-      <stop offset="1" stop-color="#fde68a"/>
+      <stop offset="0" stop-color="#D4A020"/>
+      <stop offset="1" stop-color="#FDE68A"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
   <circle cx="1020" cy="70" r="150" fill="#ffffff" opacity="0.06"/>
   <circle cx="120" cy="330" r="180" fill="#ffffff" opacity="0.05"/>
   <text x="70" y="145" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff">Friheim — Midgard Pure</text>
+  <polygon points="760,96 778,114 760,132 742,114" fill="#D4A020"/>
   <rect x="74" y="172" width="210" height="8" rx="4" fill="url(#gold)"/>
-  <text x="70" y="232" font-family="Inter, Arial, sans-serif" font-size="34" fill="#dbeafe">Close to kRO. No pay-to-win.</text>
-  <text x="70" y="282" font-family="Inter, Arial, sans-serif" font-size="24" fill="#bfdbfe">Native Rust client · Docker Linux server · Auction House · Credits from gameplay</text>
+  <text x="70" y="232" font-family="Inter, Arial, sans-serif" font-size="34" fill="#EAF1FA">Close to kRO. No pay-to-win.</text>
+  <text x="70" y="282" font-family="Inter, Arial, sans-serif" font-size="24" fill="#A9BCD4">Native Rust client · Docker Linux server · Auction House · Credits from gameplay</text>
 </svg>
