@@ -1,8 +1,8 @@
 # Friheim UI assets (procedural)
 
 Decision (Allan, 2026-12-25): Friheim ships its **own UI assets**, visually
-close to the recent (2018+) client UI — "pra já podem ser um clone do mais
-recente" — instead of pinning newer official data.
+close to the recent (2018+) client UI — for now a clone of the most
+recent one — instead of pinning newer official data.
 
 ## Clone, not copy
 

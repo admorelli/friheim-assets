@@ -4,7 +4,12 @@ This repository holds only assets **owned by the Friheim project**: branding
 (e.g. `assets/banner.svg`), client configuration templates
 (`client/data/clientinfo.xml`) and Friheim patches/overrides (`patches/`).
 Friheim is a free, no-pay-to-win Ragnarok Online Renewal server family
-(Pure 1–5x, Swift 6–20x, Storm 50–100x; first server: Midgard Pure).
+(Pure/Swift/Storm; first server: Midgard Pure). The 1–5x / 6–20x / 50–100x figures are internal design bands: each server's exact rate is set by Friheim and fixed for everyone — players choose a server, never an XP rate.
+
+**Language rule (Allan, 2026-12-25):** Friheim product and repos are
+English-first; translations are generated later from the English source.
+Conversation/memory with Allan stay pt-PT; do not write new product or
+repo text in Portuguese.
 
 ## Hard boundary: no Gravity data
 
@@ -18,7 +23,7 @@ Friheim is a free, no-pay-to-win Ragnarok Online Renewal server family
   that apply on top of the player's own data.
 - No secrets, credentials or personal data in templates. `clientinfo.xml`
   templates use placeholder/local addresses (e.g. `127.0.0.1`, port 6900,
-  PACKETVER 20220406); real server addresses are set by the
+  PACKETVER 20250402); real server addresses are set by the
   launcher/umbrella config, not baked into assets.
 
 ## Relation to other repos
