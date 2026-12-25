@@ -1,0 +1,29 @@
+{
+  "version": "prototype-v2",
+  "master": "media-generation-create-one-professional-fantas-0-659d7ad4-900f-4abc-8d02-9d73446924bc.webp",
+  "icons": [
+    "sword",
+    "shield",
+    "potion-hp",
+    "potion-sp",
+    "card",
+    "gem",
+    "scroll",
+    "boots",
+    "ring",
+    "bow",
+    "staff",
+    "axe",
+    "skill-fire",
+    "skill-heal",
+    "skill-lightning",
+    "skill-frost"
+  ],
+  "master_size_px": 256,
+  "review_sizes_px": [
+    24,
+    48,
+    96
+  ],
+  "provenance": "Original Friheim prototype art generated for this project; no Gravity or third-party assets."
+}
